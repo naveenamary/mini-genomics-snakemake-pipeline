@@ -1,4 +1,5 @@
-
+.snakemake/
+results/
 # pixi environments
 .pixi
 *.egg-info
