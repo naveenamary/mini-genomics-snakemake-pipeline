@@ -1,6 +1,6 @@
 # Automated Genomic Variant Calling Pipeline (Snakemake)
 
-A lightweight, reproducible bioinformatics pipeline built with Snakemake to process targeted sequencing data, align reads using BWA, process BAM files with SAMtools, and call variants via BCFTools.
+ lightweight, reproducible bioinformatics pipeline built with Snakemake to process targeted sequencing data, align reads using BWA, process BAM files with SAMtools, and call variants via BCFTools.
 
 ## Workflow Overview
 1. **map_reads**: Aligns raw FASTQ sample reads against a reference genome using BWA MEM.
@@ -17,8 +17,14 @@ A lightweight, reproducible bioinformatics pipeline built with Snakemake to proc
 ```bash
 conda create -n snakemake_env -c bioconda -c conda-forge snakemake bwa samtools bcftools graphviz -y
 conda activate snakemake_env
+```
+
+## How to Run
+
+```bash
 # Perform a dry-run test
 snakemake -n
 
 # Run the pipeline (optimized for low-RAM environments)
 snakemake --cores 1
+```
